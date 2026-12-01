@@ -353,7 +353,6 @@
 	// Javascript - Typescript
 	"js/ts.experimental.useTsgo": true,
 	"js/ts.updateImportsOnFileMove.enabled": "always",
-	// Image Carousel
 	// JSON
 	"json.schemaDownload.enable": false,
 	// JS - TS
