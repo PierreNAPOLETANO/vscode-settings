@@ -1,53 +1,22 @@
 {
 	// Formatters
-	"[astro]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[blade]": {
-		"editor.defaultFormatter": "shufo.vscode-blade-formatter"
-	},
-	"[css]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[javascript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[javascriptreact]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[json]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[jsonc]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[jsonl]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[php]": {
-		"editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
-	},
-	"[scss]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[typescript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[typescriptreact]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
+	"[astro]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[blade]": { "editor.defaultFormatter": "shufo.vscode-blade-formatter" },
+	"[css]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[html]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[javascriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[jsonl]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[php]": { "editor.defaultFormatter": "bmewburn.vscode-intelephense-client" },
+	"[scss]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
 	// Accessibility
 	"accessibility.replEditor.autoFocusReplExecution": "none",
-	"accessibility.signals.clear": {
-		"announcement": "off",
-		"sound": "off"
-	},
-	"accessibility.signals.codeActionApplied": {
-		"sound": "off"
-	},
+	"accessibility.signals.clear": { "announcement": "off", "sound": "off" },
+	"accessibility.signals.codeActionApplied": { "sound": "off" },
 	// Agents
 	"agents.voice.agentProgress": false,
 	"agents.voice.handsFree": false,
@@ -102,9 +71,7 @@
 	"chat.extensionUnification.enabled": false,
 	"chat.harnessSwitchFeedbackSurvey.enabled": false,
 	"chat.htmlPreview.enabled": false,
-	"chat.implicitContext.enabled": {
-		"panel": "never"
-	},
+	"chat.implicitContext.enabled": { "panel": "never" },
 	"chat.inlineAttachments.enabled": false,
 	"chat.math.enabled": false,
 	"chat.mcp.apps.enabled": false,
@@ -137,6 +104,7 @@
 	"debug.openDebug": "neverOpen",
 	"debug.showBreakpointsInOverviewRuler": false,
 	// Diff Editor
+	"diffEditor.experimental.showEmptyDecorations": false,
 	"diffEditor.renderSideBySide": false,
 	// Editor
 	"editor.acceptSuggestionOnCommitCharacter": false,
@@ -170,6 +138,8 @@
 	"editor.comments.ignoreEmptyLines": false,
 	"editor.comments.insertSpace": false,
 	"editor.copyWithSyntaxHighlighting": false,
+	"editor.cursorBlinking": "solid",
+	"editor.cursorStyle": "block",
 	"editor.cursorSurroundingLinesStyle": "all",
 	"editor.defaultColorDecorators": "never",
 	"editor.detectIndentation": false,
@@ -180,6 +150,7 @@
 	"editor.editContext": false,
 	"editor.emptySelectionClipboard": false,
 	"editor.experimental.asyncTokenization": false,
+	"editor.experimentalGpuAcceleration": "on",
 	"editor.experimentalWhitespaceRendering": "off",
 	"editor.find.addExtraSpaceOnTop": false,
 	"editor.find.cursorMoveOnType": false,
@@ -195,6 +166,7 @@
 	"editor.fontLigatures": false,
 	"editor.formatOnSave": true,
 	"editor.fullwidthCharacterWidth": "twoCells",
+	"editor.glyphMargin": false,
 	"editor.guides.bracketPairsHorizontal": false,
 	"editor.guides.highlightActiveBracketPair": false,
 	"editor.guides.highlightActiveIndentation": false,
@@ -215,6 +187,7 @@
 	"editor.inlineSuggest.syntaxHighlightingEnabled": false,
 	"editor.insertSpaces": false,
 	"editor.lightbulb.enabled": "off",
+	"editor.lineNumbers": "off",
 	"editor.linkedEditing": true,
 	"editor.matchBrackets": "never",
 	"editor.minimap.enabled": false,
@@ -256,10 +229,8 @@
 	"editor.stickyScroll.enabled": false,
 	"editor.stickyScroll.scrollWithEditor": false,
 	"editor.suggestOnTriggerCharacters": false,
-	"editor.unicodeHighlight.allowedLocales": {
-		"_os": false,
-		"_vscode": false
-	},
+	"editor.textMateWebAssembly": true,
+	"editor.unicodeHighlight.allowedLocales": { "_os": false, "_vscode": false },
 	"editor.unicodeHighlight.ambiguousCharacters": false,
 	"editor.unicodeHighlight.includeComments": false,
 	"editor.unicodeHighlight.includeStrings": false,
@@ -267,14 +238,10 @@
 	"editor.unicodeHighlight.nonBasicASCII": false,
 	"editor.unusualLineTerminators": "off",
 	"editor.wordBasedSuggestions": "off",
+	"editor.wordWrap": "on",
 	"editor.wrappingIndent": "none",
-	"emmet.includeLanguages": {
-		"blade.php": "html",
-		"twig": "html"
-	},
 	// Emmet
-	"emmet.showAbbreviationSuggestions": false,
-	"emmet.showExpandedAbbreviation": "never",
+	"emmet.includeLanguages": { "blade.php": "html", "twig": "html" },
 	"emmet.triggerExpansionOnTab": true,
 	// Explorer
 	"explorer.autoReveal": false,
@@ -321,9 +288,6 @@
 	"files.restoreUndoStack": false,
 	"files.trimFinalNewlines": true,
 	"files.trimTrailingWhitespace": true,
-	"files.watcherExclude": {
-		"**": true
-	},
 	// Git
 	"git.autofetch": false,
 	"git.autorefresh": false,
@@ -360,6 +324,7 @@
 	// Merge Conflict
 	"merge-conflict.codeLens.enabled": false,
 	"merge-conflict.decorators.enabled": false,
+	"notebook.cellToolbarVisibility": "hover",
 	// NPM
 	"npm.autoDetect": "off",
 	"npm.fetchOnlinePackageInfo": false,
@@ -384,6 +349,7 @@
 	"remote.downloadExtensionsLocally": false,
 	// SCM
 	"scm.diffDecorations": "none",
+	"scm.diffDecorationsGutterVisibility": "hover",
 	// Search
 	"search.exclude": {
 		"_ide_helper_models.php": true,
@@ -421,24 +387,16 @@
 	"telemetry.feedback.enabled": false,
 	"telemetry.telemetryLevel": "off",
 	// Terminal
-	"terminal.integrated.cursorBlinking": true,
-	"terminal.integrated.cursorStyleInactive": "block",
-	"terminal.integrated.enablePersistentSessions": false,
-	"terminal.integrated.fontFamily": "monospace",
-	"terminal.integrated.gpuAcceleration": "off",
-	"terminal.integrated.resizeDimensionsOverlay.enabled": false,
-	"terminal.integrated.scrollback": 0,
-	"terminal.integrated.shellIntegration.enabled": false,
-	"terminal.integrated.smoothScrolling": false,
-	"terminal.integrated.tabs.enabled": false,
+	"terminal.integrated.cursorStyle": "line",
+	"terminal.integrated.cursorStyleInactive": "line",
 	// Update
 	"update.enableWindowsBackgroundUpdates": false,
 	"update.mode": "none",
 	"update.showOutdatedBuildReminder": false,
 	"update.showReleaseNotes": false,
 	"update.titleBar": false,
-	"window.border": "none",
 	// Window
+	"window.border": "none",
 	"window.commandCenter": false,
 	"window.confirmSaveUntitledWorkspace": false,
 	// Window
@@ -455,7 +413,6 @@
 	"window.titleBarStyle": "native",
 	// Workbench
 	"workbench.accounts.showAvatar": false,
-	// Workbench
 	"workbench.activityBar.compact": true,
 	"workbench.activityBar.iconClickBehavior": "focus",
 	"workbench.activityBar.location": "hidden",
@@ -496,6 +453,8 @@
 	"workbench.editor.sharedViewState": false,
 	"workbench.editor.showTabs": "none",
 	"workbench.editor.tabActionCloseVisibility": false,
+	"workbench.editor.tabActionUnpinVisibility": false,
+	"workbench.editor.titleScrollbarVisibility": "hidden",
 	"workbench.editor.useModal": "off",
 	"workbench.enableExperiments": false,
 	"workbench.experimental.modernUI": false,
