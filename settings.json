@@ -1,22 +1,53 @@
 {
 	// Formatters
-	"[astro]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[blade]": { "editor.defaultFormatter": "shufo.vscode-blade-formatter" },
-	"[css]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[html]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[javascriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[jsonl]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[php]": { "editor.defaultFormatter": "bmewburn.vscode-intelephense-client" },
-	"[scss]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
-	"[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+	"[astro]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[blade]": {
+		"editor.defaultFormatter": "shufo.vscode-blade-formatter"
+	},
+	"[css]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[html]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[jsonl]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[php]": {
+		"editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+	},
+	"[scss]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
 	// Accessibility
 	"accessibility.replEditor.autoFocusReplExecution": "none",
-	"accessibility.signals.clear": { "announcement": "off", "sound": "off" },
-	"accessibility.signals.codeActionApplied": { "sound": "off" },
+	"accessibility.signals.clear": {
+		"announcement": "off",
+		"sound": "off"
+	},
+	"accessibility.signals.codeActionApplied": {
+		"sound": "off"
+	},
 	// Agents
 	"agents.voice.agentProgress": false,
 	"agents.voice.handsFree": false,
@@ -71,7 +102,9 @@
 	"chat.extensionUnification.enabled": false,
 	"chat.harnessSwitchFeedbackSurvey.enabled": false,
 	"chat.htmlPreview.enabled": false,
-	"chat.implicitContext.enabled": { "panel": "never" },
+	"chat.implicitContext.enabled": {
+		"panel": "never"
+	},
 	"chat.inlineAttachments.enabled": false,
 	"chat.math.enabled": false,
 	"chat.mcp.apps.enabled": false,
@@ -230,7 +263,10 @@
 	"editor.stickyScroll.scrollWithEditor": false,
 	"editor.suggestOnTriggerCharacters": false,
 	"editor.textMateWebAssembly": true,
-	"editor.unicodeHighlight.allowedLocales": { "_os": false, "_vscode": false },
+	"editor.unicodeHighlight.allowedLocales": {
+		"_os": false,
+		"_vscode": false
+	},
 	"editor.unicodeHighlight.ambiguousCharacters": false,
 	"editor.unicodeHighlight.includeComments": false,
 	"editor.unicodeHighlight.includeStrings": false,
@@ -241,7 +277,10 @@
 	"editor.wordWrap": "on",
 	"editor.wrappingIndent": "none",
 	// Emmet
-	"emmet.includeLanguages": { "blade.php": "html", "twig": "html" },
+	"emmet.includeLanguages": {
+		"blade.php": "html",
+		"twig": "html"
+	},
 	"emmet.triggerExpansionOnTab": true,
 	// Explorer
 	"explorer.autoReveal": false,
@@ -288,6 +327,14 @@
 	"files.restoreUndoStack": false,
 	"files.trimFinalNewlines": true,
 	"files.trimTrailingWhitespace": true,
+	"files.watcherExclude": {
+		"**/.git/objects/**": true,
+		"**/.venv/**": true,
+		"**/build/**": true,
+		"**/dist/**": true,
+		"**/node_modules/**": true,
+		"**/vendor/**": true
+	},
 	// Git
 	"git.autofetch": false,
 	"git.autorefresh": false,
@@ -366,6 +413,8 @@
 		"**/.vscode": true,
 		"**/*.code-search": true,
 		"**/bower_components": false,
+		"**/build": true,
+		"**/dist": true,
 		"**/node_modules": true,
 		"**/Thumbs.db": true,
 		"**/vendor": true
@@ -447,6 +496,7 @@
 		"notebookEditors": false,
 		"untitledEditors": false
 	},
+	"workbench.editor.limit.enabled": true,
 	"workbench.editor.mouseBackForwardToNavigate": false,
 	"workbench.editor.restoreEditors": false,
 	"workbench.editor.restoreViewState": false,
