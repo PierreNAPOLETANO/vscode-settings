@@ -170,6 +170,7 @@
 	"editor.comments.ignoreEmptyLines": false,
 	"editor.comments.insertSpace": false,
 	"editor.copyWithSyntaxHighlighting": false,
+	"editor.cursorBlinking": "solid",
 	"editor.defaultColorDecorators": "never",
 	"editor.detectIndentation": false,
 	"editor.doubleClickSelectsBlock": false,
@@ -190,11 +191,12 @@
 	"editor.find.seedSearchStringFromSelection": "never",
 	"editor.folding": false,
 	"editor.foldingHighlight": false,
-	"editor.fontFamily": "'Fira Code', monospace",
-	"editor.fontLigatures": true,
-	"editor.fontSize": 13,
+	"editor.fontFamily": "'DejaVu Sans Mono', 'Liberation Mono', monospace",
+	"editor.fontLigatures": false,
+	"editor.fontSize": 15,
 	"editor.fontWeight": "normal",
 	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "modifications",
 	"editor.fullwidthCharacterWidth": "twoCells",
 	"editor.guides.bracketPairsHorizontal": false,
 	"editor.guides.highlightActiveBracketPair": false,
@@ -216,7 +218,7 @@
 	"editor.inlineSuggest.syntaxHighlightingEnabled": false,
 	"editor.insertSpaces": false,
 	"editor.lightbulb.enabled": "off",
-	"editor.lineHeight": 24,
+	"editor.lineHeight": 1.6,
 	"editor.linkedEditing": true,
 	"editor.links": false,
 	"editor.matchBrackets": "never",
@@ -246,8 +248,11 @@
 	"editor.renderControlCharacters": true,
 	"editor.renderFinalNewline": "off",
 	"editor.renderLineHighlight": "none",
-	"editor.renderWhitespace": "selection",
+	"editor.renderWhitespace": "boundary",
 	"editor.roundedSelection": false,
+	"editor.rulers": [
+		80
+	],
 	"editor.screenReaderAnnounceInlineSuggestion": false,
 	"editor.scrollbar.horizontal": "hidden",
 	"editor.scrollbar.horizontalScrollbarSize": 0,
@@ -284,7 +289,6 @@
 		"blade.php": "html",
 		"twig": "html"
 	},
-	//"emmet.showExpandedAbbreviation": "never",
 	"emmet.triggerExpansionOnTab": true,
 	// explorer
 	"explorer.autoReveal": false,
@@ -322,6 +326,7 @@
 		"artisan": "php"
 	},
 	"files.autoSave": "off",
+	"files.encoding": "utf8",
 	"files.eol": "\n",
 	"files.exclude": {
 		"**/.DS_Store": true,
@@ -349,6 +354,7 @@
 		"**/vendor/**": true
 	},
 	// git
+	"git.alwaysSignOff": true,
 	"git.autofetch": false,
 	"git.autorefresh": false,
 	"git.autoRepositoryDetection": false,
@@ -356,11 +362,11 @@
 	"git.confirmEmptyCommits": false,
 	"git.confirmForcePush": false,
 	"git.confirmNoVerifyCommit": false,
-	"git.confirmSync": false,
+	"git.confirmSync": true,
 	"git.countBadge": "off",
 	"git.decorations.enabled": false,
 	"git.detectSubmodules": false,
-	"git.enableCommitSigning": true,
+	"git.enableCommitSigning": false,
 	"git.enabled": false,
 	"git.enableStatusBarSync": false,
 	"git.openRepositoryInParentFolders": "never",
@@ -379,8 +385,8 @@
 	"js/ts.tsserver.automaticTypeAcquisition.enabled": false,
 	"js/ts.tsserver.useSyntaxServer": "always",
 	"js/ts.updateImportsOnFileMove.enabled": "always",
-	"json.maxItemsComputed": 500,
 	// json
+	"json.maxItemsComputed": 500,
 	"json.schemaDownload.enable": false,
 	// JS - TS
 	"jsts-chat-features.skills.enabled": false,
@@ -515,7 +521,6 @@
 	"workbench.activityBar.compact": true,
 	"workbench.activityBar.iconClickBehavior": "focus",
 	"workbench.activityBar.location": "hidden",
-	"workbench.appearanceCustomization.layout": "separate",
 	"workbench.browser.autoReloadOnFileChange": false,
 	"workbench.browser.enableChatTools": false,
 	"workbench.browser.searchEngine": "none",
@@ -524,9 +529,6 @@
 	"workbench.cloudChanges.autoResume": "off",
 	"workbench.cloudChanges.continueOn": "off",
 	"workbench.colorCustomizations": {
-		"[Quiet Light]": {
-			"editor.background": "#FAF6EC"
-		},
 		"editorStickyScroll.shadow": "#00000000",
 		"inlineChat.shadow": "#00000000",
 		"listFilterWidget.shadow": "#00000000",
@@ -535,7 +537,6 @@
 		"sideBarStickyScroll.shadow": "#00000000",
 		"widget.shadow": "#00000000"
 	},
-	"workbench.colorTheme": "Dark Modern",
 	"workbench.commandPalette.history": 0,
 	"workbench.commandPalette.showAskInChat": false,
 	"workbench.editor.centeredLayoutAutoResize": false,
@@ -567,7 +568,7 @@
 	"workbench.enableExperiments": false,
 	"workbench.experimental.modernUI": false,
 	"workbench.experimental.modernUIEditorTabStyle": "pill",
-	"workbench.iconTheme": "symbols",
+	"workbench.iconTheme": "",
 	"workbench.layoutControl.enabled": false,
 	"workbench.layoutControl.type": "toggles",
 	"workbench.localHistory.enabled": false,
